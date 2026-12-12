@@ -1,0 +1,11 @@
+Odyssey Weather Controller — Cinematic Edition v1.0
+Project creator, design direction and testing: Sch11Zo
+https://www.nexusmods.com/profile/Sch11Zo
+Development assisted by ChatGPT (OpenAI).
+Initial technical reference: Atmospheric Greece - Dark Weather Overhaul by Mixitricksi
+https://www.nexusmods.com/assassinscreedodyssey/mods/514
+Interface: PySide6 / Qt.
+Unofficial modification; not affiliated with Ubisoft.
+Permission to publish granted by Mixitricksi, as reported by Sch11Zo. Third-party license review remains pending.
+
+v1.0: onedir test build. Keep OdysseyWeatherController.exe and _internal together in the game root. Do not upload yet. See LICENSES.txt.

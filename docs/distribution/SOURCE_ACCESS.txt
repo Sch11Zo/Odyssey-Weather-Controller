@@ -1,0 +1,15 @@
+SOURCE ACCESS — PRE-PUBLICATION WORKSHEET
+Odyssey Weather Controller v1.0 — Sch11Zo
+The URLs below identify upstream releases. This file alone is not a complete corresponding-source delivery or legal clearance.
+Qt 6.12.1: https://download.qt.io/archive/qt/6.12/6.12.1/
+PySide6 / Shiboken6 6.12.1: https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.1-src/
+Python 3.11.9: https://www.python.org/downloads/release/python-3119/
+Python license: https://docs.python.org/release/3.11.9/license.html
+Qt third-party notices: https://doc.qt.io/qt-6/licensing.html
+Qt for Python notices: https://doc.qt.io/qtforpython-6/licenses.html
+OpenSSL 3.0.13: https://github.com/openssl/openssl/tree/openssl-3.0.13
+libffi: exact version and build still to verify.
+Microsoft runtime: https://learn.microsoft.com/en-us/cpp/windows/redistributing-visual-cpp-files
+Before publishing, obtain matching complete corresponding sources including build scripts, required patches/configuration and notices; make available without further charge via an appropriate source distribution mechanism. Verify license scope of each shipped component and maintain access for as long as required. Test replacement with ABI-compatible modified Qt/PySide/Shiboken libraries; no restriction on reverse engineering for debugging such modifications. Do not impose mod-specific permissions on third-party components.
+
+Distribution review update: Microsoft MSVCP140 and VCRUNTIME140 runtime DLLs removed from all _internal subdirectories. Install the official Microsoft x64 redistributable separately: https://aka.ms/vc14/vc_redist.x64.exe . Author reported successful clean Windows Sandbox test with this configuration. Qt corresponding sources, notices and replacement test remain open; libffi provenance remains unverified. Not cleared for public upload.

@@ -1,0 +1,3 @@
+LIBRARY REPLACEMENT — VALIDATION GUIDE
+Close the panel and game. Back up the entire distribution. In a separate test copy, replace the relevant libraries in _internal/PySide6 or _internal/shiboken6 with compatible builds of the corresponding libraries. Preserve module names, architecture, Python ABI and Qt plugin compatibility. Start the panel and test all UI features. Do not modify the game ASI for this test. Restore the backup if necessary.
+The mod-specific permissions must not restrict LGPL rights, including modification of the covered libraries and reverse engineering for debugging those modifications. This guide does not establish that replacement has been successfully tested.

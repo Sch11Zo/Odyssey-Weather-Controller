@@ -1,0 +1,11 @@
+Odyssey Weather Controller - Sch11Zo - v1.0 local test
+
+1. Extract to a separate working folder. Run Build_EXE.bat with 64-bit Python 3 and internet access.
+2. Close the old panel. Copy OdysseyWeatherController.exe and the entire _internal folder from dist/OdysseyWeatherController next to the installed ASI. Do not replace the ASI while the game is running.
+3. Launch the EXE. Check artwork, both languages, credits, Nexus profile link and saved preferences.
+4. Load the game, initialize the controls, apply Storm and return to the game. Test automatic mode and F10.
+5. If compilation fails, send build.log. If the mod fails, send the game log and status files.
+
+This is not a public release. License and permission review, testing on a PC without Python, and extended stability testing remain pending. Weather composition control remains experimental.
+
+v1.0: onedir test build. Keep OdysseyWeatherController.exe and _internal together in the game root. Do not upload yet. See LICENSES.txt.

@@ -1,0 +1,14 @@
+DRAFT — NOT CLEARED FOR PUBLIC REDISTRIBUTION
+Based on RC5 runtime evidence; verify against v1.0 output.
+PySide6 Essentials / Shiboken6 6.12.1: LGPL-3.0/GPL-3.0 options; verify wheel notices and corresponding source, including build scripts. https://code.qt.io/cgit/pyside/pyside-setup.git/
+Qt Core, Gui, Widgets, Network, Svg and plugins: 6.12.1; verify actual build, module licenses and bundled third-party notices. https://download.qt.io/archive/qt/ ; https://doc.qt.io/qt-6/licensing.html
+Python 3.11.9: PSF license and bundled notices. https://docs.python.org/release/3.11.9/license.html
+PyInstaller 6.22.3: GPL with bootloader distribution exception; some files Apache-2.0. https://pyinstaller.org/en/stable/license.html
+OpenSSL (libcrypto-3.dll): 3.0.13; verify exact build and Apache-2.0 notices. https://www.openssl.org/source/
+libffi-8.dll: verify exact release and copyright/license. https://github.com/libffi/libffi
+Microsoft MSVCP/VCRUNTIME DLLs: 14.38.33126.1 / 14.44.35211.0 in RC5; confirm origin and redistribution rights. https://learn.microsoft.com/en-us/cpp/windows/redistributing-visual-cpp-files
+opengl32sw.dll: intentionally excluded in v1.0; verify absence in final inventory.
+Python extensions and base_library.zip: review Python and bundled bzip2, xz/liblzma and other third-party notices.
+Licenses collected from installed distributions are supplemental and not proof of complete compliance. Build-only packages are not automatically shipped.
+
+Distribution review update: Microsoft MSVCP140 and VCRUNTIME140 runtime DLLs removed from all _internal subdirectories. Install the official Microsoft x64 redistributable separately: https://aka.ms/vc14/vc_redist.x64.exe . Author reported successful clean Windows Sandbox test with this configuration. Qt corresponding sources, notices and replacement test remain open; libffi provenance remains unverified. Not cleared for public upload.

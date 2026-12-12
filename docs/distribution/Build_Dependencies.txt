@@ -1,0 +1,12 @@
+Build environment: 3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]
+Installed distributions (not necessarily shipped):
+altgraph==0.17.5
+packaging==26.4
+pefile==2024.8.26
+pip==24.0
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.11
+PySide6_Essentials==6.12.1
+pywin32-ctypes==0.2.3
+setuptools==65.5.0
+shiboken6==6.12.1

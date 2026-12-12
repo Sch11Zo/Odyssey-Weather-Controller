@@ -1,0 +1,9 @@
+SOURCE AND LICENSE REVIEW — Odyssey Weather Controller v1.0
+
+All five source archives in the supplied upstream ZIP were readable and matched the SHA-256 values in Source_Collection_Report.json. Their versions match the reported runtime version, but exact build provenance, patches and build configuration remain unverified.
+
+The companion archive Odyssey_Third_Party_Sources.zip contains the original upstream archives and the collection report. It is not certified as complete corresponding source.
+
+Original attribution metadata and referenced license files are included under Licenses/Upstream. The attribution index is intentionally overinclusive, not proof of which components were linked. Review actual Qt build configuration, OpenSSL and Python native dependency notices, translation license scope, and LGPL replacement mechanism before public binary distribution.
+
+No changes to executable or ASI. Do not apply mod-specific restrictions to third-party licensing rights.

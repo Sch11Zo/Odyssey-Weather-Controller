@@ -1,0 +1,106 @@
+UPSTREAM ATTRIBUTION INDEX
+Conservative collection of original upstream metadata and referenced license files. Includes components not necessarily built or shipped on Windows; not a binary-specific SBOM.
+
+qtbase-everywhere-src-6.12.1 | extra-cmake-modules | BSD-3-Clause | qtbase-everywhere-src-6.12.1/cmake/3rdparty/extra-cmake-modules/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | KWin | BSD 3-Clause "New" or "Revised" License | qtbase-everywhere-src-6.12.1/cmake/3rdparty/kwin/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | D3D12 Memory Allocator | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/D3D12MemoryAllocator/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Vulkan Memory Allocator | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/VulkanMemoryAllocator/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Native Style for Android | Apache License 2.0 | qtbase-everywhere-src-6.12.1/src/3rdparty/android/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | BLAKE2 (reference implementation) | Creative Commons Zero v1.0 Universal or Apache License 2.0 | qtbase-everywhere-src-6.12.1/src/3rdparty/blake2/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Efficient Binary-Decimal and Decimal-Binary Conversion Routines for IEEE Doubles | BSD 3-clause "New" or "Revised" License | qtbase-everywhere-src-6.12.1/src/3rdparty/double-conversion/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Easing Equations by Robert Penner | BSD 3-clause "New" or "Revised" License | qtbase-everywhere-src-6.12.1/src/3rdparty/easing/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Emoji Segmenter | Apache License 2.0 | qtbase-everywhere-src-6.12.1/src/3rdparty/emoji-segmenter/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | forkfd | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/forkfd/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Freetype 2 | Freetype Project License or GNU General Public License v2.0 only | qtbase-everywhere-src-6.12.1/src/3rdparty/freetype/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Freetype 2 - zlib | zlib License | qtbase-everywhere-src-6.12.1/src/3rdparty/freetype/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Freetype 2 - Bitmap Distribution Format (BDF) support | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/freetype/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Freetype 2 - Portable Compiled Format (PCF) support | MIT License and MIT Open Group variant | qtbase-everywhere-src-6.12.1/src/3rdparty/freetype/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Gradle wrapper | Apache License 2.0 | qtbase-everywhere-src-6.12.1/src/3rdparty/gradle/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | HarfBuzz-NG | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/harfbuzz-ng/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | sRGB color profile icc file | International Color Consortium License | qtbase-everywhere-src-6.12.1/src/3rdparty/icc/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | LibJPEG-turbo | Independent JPEG Group License and BSD 3-Clause "New" or "Revised" License | qtbase-everywhere-src-6.12.1/src/3rdparty/libjpeg/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | LibPNG | libpng License and PNG Reference Library version 2 | qtbase-everywhere-src-6.12.1/src/3rdparty/libpng/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | The Public Suffix List | Mozilla Public License 2.0 | qtbase-everywhere-src-6.12.1/src/3rdparty/libpsl/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | libpsl - C library to handle the Public Suffix List | BSD 3-clause "New" or "Revised" License | qtbase-everywhere-src-6.12.1/src/3rdparty/libpsl/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | MD4 | Public Domain | qtbase-everywhere-src-6.12.1/src/3rdparty/md4/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | MD4C | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/md4c/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | MD5 | Public Domain | qtbase-everywhere-src-6.12.1/src/3rdparty/md5/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | PCRE2 | BSD 3-clause "New" or "Revised" License with PCRE2 binary-like Packages Exception | qtbase-everywhere-src-6.12.1/src/3rdparty/pcre2/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | PCRE2 - Stack-less Just-In-Time Compiler | BSD 2-clause "Simplified" License | qtbase-everywhere-src-6.12.1/src/3rdparty/pcre2/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Pixman | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/pixman/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Secure Hash Algorithms SHA-384 and SHA-512 | BSD 3-clause "New" or "Revised" License | qtbase-everywhere-src-6.12.1/src/3rdparty/rfc6234/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Secure Hash Algorithm SHA-1 | Public Domain | qtbase-everywhere-src-6.12.1/src/3rdparty/sha1/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Secure Hash Algorithm SHA-3 - brg_endian | BSD 2-clause "Simplified" License | qtbase-everywhere-src-6.12.1/src/3rdparty/sha3/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Secure Hash Algorithm SHA-3 - Keccak | Creative Commons Zero v1.0 Universal | qtbase-everywhere-src-6.12.1/src/3rdparty/sha3/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | SipHash Algorithm | Creative Commons Zero v1.0 Universal | qtbase-everywhere-src-6.12.1/src/3rdparty/siphash/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | SQLite | SQLite Blessing | qtbase-everywhere-src-6.12.1/src/3rdparty/sqlite/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | TinyCBOR | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/tinycbor/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | DejaVu Fonts | Bitstream Vera Font License | qtbase-everywhere-src-6.12.1/src/3rdparty/wasm/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland KDE DBus Menu Protocol | GNU Lesser General Public License 2.1 or later | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/appmenu/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland Color Management Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/color-management/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland Fractional Scale Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/fractional-scale/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland Fullscreen Shell Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/fullscreen-shell/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland Linux Dmabuf V1 Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/linux-dmabuf/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland Linux Dmabuf Unstable V1 Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/linux-dmabuf/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland Pointer Gestures Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/pointer-gestures/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland Pointer Warp Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/pointer-warp/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Presentation Time Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/presentation-time/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland Scaler Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/scaler/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland Session Management Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/session-management/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland Tablet Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/tablet/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland Text Input Protocol v1 | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/text-input/v1/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland Text Input Protocol v2 | HPND License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/text-input/v2/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland Text Input Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/text-input/v3/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland Viewporter Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/viewporter/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/wayland/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland EGLStream Controller Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/wl-eglstream/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wlr Data Control Unstable V1 Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/wlr-data-control/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland Primary Selection Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/wp-primary-selection/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland xdg-activation Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/xdg-activation/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland xdg-decoration Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/xdg-decoration/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland Dialog Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/xdg-dialog/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland XDG Foreign Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/xdg-foreign/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland XDG Output Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/xdg-output/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland XDG Shell Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/xdg-shell/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland XDG System Bell Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/xdg-system-bell/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wayland xdg-toplevel-icon Protocol | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/wayland/protocols/xdg-toplevel-icon/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Wintab API | LCS-Telegraphics License | qtbase-everywhere-src-6.12.1/src/3rdparty/wintab/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | XCB-XInput | MIT License | qtbase-everywhere-src-6.12.1/src/3rdparty/xcb/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Data Compression Library (zlib) | zlib License | qtbase-everywhere-src-6.12.1/src/3rdparty/zlib/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | tl::expected | Creative Commons Zero v1.0 Universal | qtbase-everywhere-src-6.12.1/src/corelib/global/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | QEventDispatcher on macOS | BSD 3-clause "New" or "Revised" License | qtbase-everywhere-src-6.12.1/src/corelib/kernel/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Apache Tika MimeType Definitions | Apache License 2.0 | qtbase-everywhere-src-6.12.1/src/corelib/mimetypes/3rdparty/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Unicode Character Database (UCD) | Unicode License Agreement - Data Files and Software (2016) | qtbase-everywhere-src-6.12.1/src/corelib/text/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Unicode Common Locale Data Repository (CLDR) | Unicode License v3 | qtbase-everywhere-src-6.12.1/src/corelib/text/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | libdbus-1 headers | Academic Free License v2.1, or GNU General Public License v2.0 or later | qtbase-everywhere-src-6.12.1/src/dbus/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | OpenGL Headers | MIT License | qtbase-everywhere-src-6.12.1/src/gui/opengl/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | OpenGL ES 2 Headers | MIT License | qtbase-everywhere-src-6.12.1/src/gui/opengl/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Anti-aliasing rasterizer from FreeType 2 | Freetype Project License or GNU General Public License v2.0 only | qtbase-everywhere-src-6.12.1/src/gui/painting/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Smooth Scaling Algorithm | BSD 2-clause "Simplified" License and Imlib2 License | qtbase-everywhere-src-6.12.1/src/gui/painting/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | X Server helper | X11 License and Historical Permission Notice and Disclaimer | qtbase-everywhere-src-6.12.1/src/gui/painting/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Mipmap generator for D3D12 | MIT License | qtbase-everywhere-src-6.12.1/src/gui/rhi/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Adobe Glyph List For New Fonts | BSD 3-Clause "New" or "Revised" License | qtbase-everywhere-src-6.12.1/src/gui/text/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | XSVG | Historical Permission Notice and Disclaimer - sell variant | qtbase-everywhere-src-6.12.1/src/gui/util/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Vulkan API Registry | Apache License 2.0 or MIT License | qtbase-everywhere-src-6.12.1/src/gui/vulkan/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Cocoa Platform Plugin | BSD 3-clause "New" or "Revised" License | qtbase-everywhere-src-6.12.1/src/plugins/platforms/cocoa/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | cmake-runcmake-test-modules | BSD 3-Clause "New" or "Revised" License | qtbase-everywhere-src-6.12.1/src/testinternal/3rdparty/cmake/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Catch2 | Boost Software License 1.0 | qtbase-everywhere-src-6.12.1/src/testlib/3rdparty/catch2/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Cycle | MIT License | qtbase-everywhere-src-6.12.1/src/testlib/3rdparty/cycle/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Linux Performance Events | GNU General Public License v2.0 only with Linux Syscall Note | qtbase-everywhere-src-6.12.1/src/testlib/3rdparty/linux/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Valgrind | BSD 4-clause "Original" or "Old" License | qtbase-everywhere-src-6.12.1/src/testlib/3rdparty/valgrind/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Entry Index First | MIT License | qtbase-everywhere-src-6.12.1/tests/auto/cmake/RunCMake/Sbom/attributions/entry_index/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Entry Index Second | MIT License | qtbase-everywhere-src-6.12.1/tests/auto/cmake/RunCMake/Sbom/attributions/entry_index/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Entry Index Third | MIT License | qtbase-everywhere-src-6.12.1/tests/auto/cmake/RunCMake/Sbom/attributions/entry_index/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Sbom Test Parent | MIT License | qtbase-everywhere-src-6.12.1/tests/auto/cmake/RunCMake/Sbom/attributions/multi_entry/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | Sbom Test Child | BSD 3-Clause New or Revised License | qtbase-everywhere-src-6.12.1/tests/auto/cmake/RunCMake/Sbom/attributions/multi_entry/qt_attribution.json
+qtbase-everywhere-src-6.12.1 | WebGradients | MIT License | qtbase-everywhere-src-6.12.1/util/gradientgen/qt_attribution.json
+qtimageformats-everywhere-src-6.12.1 | TIFF Software Distribution (libtiff) | libtiff License | qtimageformats-everywhere-src-6.12.1/src/3rdparty/libtiff/qt_attribution.json
+qtimageformats-everywhere-src-6.12.1 | WebP (libwebp) | BSD 3-clause "New" or "Revised" License | qtimageformats-everywhere-src-6.12.1/src/3rdparty/libwebp/qt_attribution.json
+pyside-setup-everywhere-src-6.12.1 | Selected Material Icons | Apache License Version 2.0 | pyside-setup-everywhere-src-6.12.1/examples/demos/colorpaletteclient/icons/qt_attribution.json
+pyside-setup-everywhere-src-6.12.1 | Marked (WebEngine Markdown Editor example) | MIT License | pyside-setup-everywhere-src-6.12.1/examples/webenginewidgets/markdowneditor/resources/3rdparty/qt_attribution.json
+pyside-setup-everywhere-src-6.12.1 | Markdown.css (WebEngine Markdown Editor example) | Apache License 2.0 | pyside-setup-everywhere-src-6.12.1/examples/webenginewidgets/markdowneditor/resources/3rdparty/qt_attribution.json
+pyside-setup-everywhere-src-6.12.1 | Tango Icon Library | Public Domain | pyside-setup-everywhere-src-6.12.1/examples/webenginewidgets/simplebrowser/data/3rdparty/qt_attribution.json
+pyside-setup-everywhere-src-6.12.1 | Python | PSF LICENSE AGREEMENT FOR PYTHON 3.7.0 | pyside-setup-everywhere-src-6.12.1/sources/shiboken6/libshiboken/qt_attribution.json
+pyside-setup-everywhere-src-6.12.1 | Python | Python License 2.0 | pyside-setup-everywhere-src-6.12.1/sources/shiboken6/shibokenmodule/files.dir/shibokensupport/signature/qt_attribution.json
+
+Unresolved referenced files: []

@@ -1,0 +1,15 @@
+v1.0 — validation build
+- Final version label; unchanged climate ASI and panel controls.
+- Removed optional software renderer.
+- Updated tested game version and reference mod permission.
+- Updated license collection and source access worksheet.
+
+RC5 — Release Preparation (local test)
+- Pinned build dependencies to versions reported by RC4; requires Python 3.11.9 x64.
+- Retained English and Brazilian Portuguese Qt translations; no DLLs intentionally removed.
+- Added draft notices, installation guides and release checklist.
+- Automated local-test ZIP and inventory generation.
+- Panel version labels updated; weather engine unchanged.
+RC4 — Distribution: onedir build and license collection.
+RC3 — Corrected technical reference credits and link.
+RC2 — Embedded author attribution; removed author configuration dependency.

@@ -1,0 +1,12 @@
+PUBLIC RELEASE BLOCKED — v1.0 VALIDATION ONLY
+[x] RC5 functional and stability tests reported successful by author.
+[x] Reference mod publication permission reported received by Sch11Zo; retain record.
+[x] Tested game version 1.5.6.
+[x] Optional software renderer removal tested on author's PC.
+[ ] Compile v1.0 and verify new ZIP, version text, connection, manual/automatic/stop, languages, credits.
+[ ] Review new inventory, all native library versions, exact licenses and third-party notices; confirm renderer absent.
+[ ] Provide complete corresponding sources and build instructions via compliant distribution mechanism. See SOURCE_ACCESS.txt.
+[ ] Confirm libffi version and Microsoft redistribution rights.
+[ ] Test replacement with ABI-compatible modified Qt/PySide/Shiboken libraries.
+[ ] Test on clean Windows without Python, including compatibility without software renderer.
+[ ] Review artwork and Nexus publishing rules; publish only after clearance.

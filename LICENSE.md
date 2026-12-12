@@ -1,0 +1,3 @@
+# Project license status
+
+This snapshot is intended for source inspection. No new open-source license is granted by this document. The project maintainer must confirm the intended first-party license and the scope of any permission from the reference mod author before making the repository public. Third-party components retain their own licenses and rights; nothing here restricts those rights. See `licenses/` and `docs/distribution/` for preserved notices. The archived distribution review documents retain their original status; the maintainer reports subsequent licensing approval, whose terms are not included here.

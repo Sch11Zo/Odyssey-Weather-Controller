@@ -1,0 +1,9 @@
+PRE-RELEASE LICENSE REVIEW — v1.0 (not cleared for public distribution)
+PySide6 / Shiboken6 / Qt: intended LGPLv3 distribution where applicable; see Licenses for collected notices and LGPL/GPL texts.
+Qt obligations: https://www.qt.io/development/open-source-lgpl-obligations
+Qt source: https://download.qt.io/archive/qt/
+Qt for Python source: https://code.qt.io/cgit/pyside/pyside-setup.git/
+PyInstaller: https://pyinstaller.org/en/stable/license.html
+Python: https://docs.python.org/3/license.html
+Users must be allowed to replace LGPL libraries with compatible modified versions and reverse engineer for debugging such modifications. Do not impose contrary terms.
+Before publication: review the actual Runtime_Inventory and Build_Dependencies, verify all bundled licenses/notices (including Python and Qt third-party components), obtain and provide exact corresponding source and build instructions or a compliant source offer, test library replacement, and retain the reference mod permission record. See SOURCE_ACCESS.txt. These links alone are not a complete source offer. Collected notices are not a complete compliance audit.
